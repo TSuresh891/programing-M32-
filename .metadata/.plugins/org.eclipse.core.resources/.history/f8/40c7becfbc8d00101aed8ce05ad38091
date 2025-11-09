@@ -1,0 +1,25 @@
+package com;
+
+import java.util.Scanner;
+
+public class RemoveElement {
+	public static void main(String[] args) {
+		Scanner scan= new Scanner(System.in);
+		int[] arr=ArrayOperations.readArray();
+		System.out.println("enter index to remove");
+		int index=scan.nextInt();
+		if(index<0 && index>=arr.length)
+			System.out.println("Invalid index");
+		else {
+			int j=index-1;
+			while(j<arr.length) {
+				arr[j-1]=arr[j];
+				j++;
+			}
+			arr[arr.length-1]=0;
+		}
+		ArrayOperations.displayArray(arr);
+		
+	}
+
+}

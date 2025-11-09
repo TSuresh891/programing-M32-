@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move package &apos;helper_class&apos; to &apos;array_pratice_demo/src/arrays&apos;&#x0D;&#x0A;- Original project: &apos;Arrays&apos;&#x0D;&#x0A;- Destination element: &apos;array_pratice_demo/src/arrays&apos;&#x0D;&#x0A;- Original element: &apos;Arrays/src/helper_class&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move package" destination="=array_pratice_demo/src&lt;arrays" element1="/src&lt;helper_class" flags="589830" fragments="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.movePackages" stamp="1755790549916" version="1.0"/>
+</session>

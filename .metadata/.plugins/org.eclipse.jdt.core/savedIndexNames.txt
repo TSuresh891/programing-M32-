@@ -1,0 +1,14 @@
+INDEX VERSION 1.134+C:\Programming M32 WS\.metadata\.plugins\org.eclipse.jdt.core
+2604958728.index
+3528900461.index
+3021940729.index
+306285735.index
+2178751970.index
+521750481.index
+1910212944.index
+3148336898.index
+2965401131.index
+1372146305.index
+1299383459.index
+4288071203.index
+1865797976.index

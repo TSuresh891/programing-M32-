@@ -1,0 +1,25 @@
+package org;
+
+public class Reverse {
+	public static void main(String[] args) {
+		String str="i am suresh";
+		String s="";
+		char[]  ch=str.toCharArray();
+		for(int i=ch.length-1;i>=0;i--) {
+			int last=i;
+			while(i>=0 && ch[i]!=' ' ) {
+				i--;
+			}
+			int first=i+1;
+			while(first<=last) {
+				s=s+ch[first+1];
+				
+			}
+			if(i>0) {
+				s=s+' ';
+			}
+		}
+		System.out.println(s);
+	}
+
+}

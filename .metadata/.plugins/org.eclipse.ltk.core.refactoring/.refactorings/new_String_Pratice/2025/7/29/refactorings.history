@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;new_String_Pratice.ReverseStringMeanomg&apos; to &apos;ReverseStringMeaning&apos;&#x0D;&#x0A;- Original project: &apos;new_String_Pratice&apos;&#x0D;&#x0A;- Original element: &apos;new_String_Pratice.ReverseStringMeanomg&apos;&#x0D;&#x0A;- Renamed element: &apos;new_String_Pratice.ReverseStringMeaning&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;ReverseStringMeanomg&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;new_String_Pratice{ReverseStringMeanomg.java[ReverseStringMeanomg" matchStrategy="1" name="ReverseStringMeaning" qualified="false" references="true" similarDeclarations="false" stamp="1752649192593" textual="true" version="1.0"/>
+</session>
